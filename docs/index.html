@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Enchanted Lenormand</title>
+<meta name="claude:search" content="Web app bốc bài Lenormand tiếng Việt với bộ bài 36 lá vẽ tay kiểu dễ thương trong khu vườn tiên, tông hồng và xanh da trời. Người dùng xáo bài, bốc trải 3 lá, 5 lá, 9 lá hoặc Grand Tableau 36 lá, xem luận giải theo cặp lá, phản chiếu, quân mã, nhà, gần và xa, rồi lưu nhật ký. Có thư viện nghĩa 36 lá và phần kiến thức. Lenormand card reading, oracle, cartomancy.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap">
+<link rel="icon" href="art/icon.png">
+<link rel="apple-touch-icon" href="art/icon-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#fffaf3">
+<meta name="description" content="Bốc bài Lenormand 3 lá, 5 lá, 9 lá và Grand Tableau với bộ bài 36 lá của khu vườn tiên.">
+<meta property="og:title" content="Enchanted Lenormand">
+<meta property="og:description" content="Bốc bài Lenormand với bộ bài 36 lá của khu vườn tiên.">
+<meta property="og:image" content="https://viviphan2901.github.io/enchanted-lenormand/art/share.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sheet">
+<header class="top">
+  <nav aria-label="Các phần">
+    <a href="#trai-bai">trải bài</a><a href="#bo-bai">bộ bài</a><a href="#kien-thuc">kiến thức</a><a href="#nhat-ky">nhật ký</a>
+  </nav>
+  <span class="tools"><claude-people></claude-people><claude-comment></claude-comment><claude-share></claude-share></span>
+</header>
+
+<main id="v-trai-bai">
+  <section class="hero">
+    <h1 aria-label="Enchanted Lenormand"><span class="ench" aria-hidden="true">Enchanted</span>
+      <svg class="word" viewBox="0 0 1180 330" aria-hidden="true"><text x="84" y="204" textLength="1056" lengthAdjust="spacingAndGlyphs">LENORMAND</text><path d="M104 74C118 20 190 18 172 78C150 150 98 188 44 232C10 260 0 290 30 292C78 294 106 226 172 232C222 236 240 276 300 266" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></h1>
+    <img class="girl" src="art/girl.webp" alt="" width="640" height="880">
+    <p class="tag">[bộ bài 36 lá của khu vườn tiên]</p>
+    <img class="garland" src="art/garland.webp" alt="" width="1600" height="370">
+  </section>
+  <section class="setup" id="setup"></section>
+  <div class="fanrow" aria-hidden="true"><img src="art/fan.webp" alt="" width="1480" height="860" loading="lazy"></div>
+  <section class="table" id="table"></section>
+  <section class="read" id="read"></section>
+</main>
+<main id="v-bo-bai" hidden></main>
+<main id="v-kien-thuc" hidden></main>
+<main id="v-nhat-ky" hidden></main>
+<footer><img src="art/garland.webp" alt="" width="1600" height="370" loading="lazy"><p>Lenormand là một cách suy ngẫm. Chuyện sức khỏe, pháp lý và tiền bạc quan trọng, hãy hỏi người có chuyên môn.</p></footer>
+</div>
+<dialog id="dlg" aria-label="Chi tiết lá bài"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="pairs.js"></script>
+<script src="context.js"></script>
+<script src="engine.js"></script>
+<script src="ask.js"></script>
+<script src="learn.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

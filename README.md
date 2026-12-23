@@ -1,6 +1,6 @@
 # Enchanted Lenormand
 
-Trang bốc bài Petit Lenormand bằng tiếng Việt, với bộ bài 36 lá vẽ tay.
+Trang bốc bài Petit Lenormand bằng tiếng Việt, với bộ bài 36 lá minh họa riêng.
 
 - Trải 3 lá, 5 lá (hàng ngang hoặc chữ thập), 9 lá và Grand Tableau
 - Trả lời theo câu hỏi, 630 cặp lá có lời riêng
@@ -12,7 +12,13 @@ Phần "Luận sâu theo câu hỏi" chỉ chạy khi mở trang trong claude.ai
 
 Trang tĩnh, không cần cài đặt: `python3 -m http.server -d docs`.
 
-Bật GitHub Pages: Settings, Pages, chọn nhánh `main` và thư mục `/docs`.
+Trang đang chạy: https://viviphan2901.github.io/enchanted-lenormand/
+
+Trang được dựng từ nhánh `gh-pages`, là bản sao của `docs/`. Sau khi sửa `docs/` và commit lên `main`, cập nhật trang bằng:
+
+```
+git push origin $(git subtree split --prefix=docs main):gh-pages
+```
 
 ## Thư mục
 
